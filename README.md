@@ -8,6 +8,10 @@
 
 개인 서버(wodnjs.com)의 `/haligali/` 경로에서 돌아갑니다. 로그인은 wodnjs.com 홈페이지 계정으로 합니다.
 
+## 시스템 아키텍처
+
+![할리갈리 시스템 아키텍처](docs/architecture.png)
+
 ## 실행
 
 Node.js 20 이상이 필요합니다. 외부 패키지 설치는 필요하지 않습니다.
